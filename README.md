@@ -78,7 +78,7 @@ If you are new to Git and Python I recommend reading this [article](https://ligh
     - [khronos](https://github.com/facebookresearch/Khronos.jl)
     - [modes](https://modes.readthedocs.io/en/latest/)
     - [mpb](https://mpb.readthedocs.io/en/latest/Scheme_Tutorial/) - Bloch mode solver.
-    - [EMpy](https://github.com/lbolla/EMpy)
+    - [EMpy](https://lbolla.github.io/EMpy/waveguide-mode-solvers/) ([code](https://github.com/lbolla/EMpy)) - Semivectorial and full-vectorial anisotropic/gyrotropic FD + Film Mode Matching (FMM) solvers with PMLs.
     - [philsol](https://github.com/philmain28/philsol) - Allows bends.
     - [pymode](https://github.com/smartalecH/pyMode) - Allows bends.
       - [wgms3d](http://www.soundtracker.org/raw/wgms3d/)
@@ -119,6 +119,7 @@ If you are new to Git and Python I recommend reading this [article](https://ligh
     - [grcwa](https://github.com/weiliangjinca/grcwa) - automatic differentiation included with autograd
     - [nannos](https://nannos.gitlab.io) - support for multiple backends (numpy/autograd/torch/jax)
     - [inkstone](https://github.com/alexysong/inkstone)
+    - [EMpy](https://lbolla.github.io/EMpy/rcwa-gratings/) ([code](https://github.com/lbolla/EMpy)) - Planar, conical, and 3D anisotropic RCWA with ETM stabilization.
   - FIT:
     - [wakis](https://wakis.readthedocs.io/) - a 3D Time-domain Electromagnetic solver that solves the Integral form of Maxwell's equations using the Finite Integration Technique (FIT) numerical method. 
   - [Bempp](https://bempp.com) - Open-source computational boundary element platform to solve electrostatic, acoustic and electromagnetic problems
@@ -158,6 +159,7 @@ If you are new to Git and Python I recommend reading this [article](https://ligh
     - [TMM](https://github.com/sbyrnes321/tmm)
     - [tmmax](https://github.com/bahremsd/tmmax)
     - [PyElli](https://github.com/PyEllips/pyElli) - Toolkit for 1D optical simulations, with a focus on ellipsometry
+    - [EMpy](https://lbolla.github.io/EMpy/transfer-matrix-multilayers/) ([code](https://github.com/lbolla/EMpy)) - 2×2 isotropic and 4×4 Yeh–Berreman anisotropic multilayers and liquid crystals.
 
 - circuit simulation:
 
@@ -169,6 +171,7 @@ If you are new to Git and Python I recommend reading this [article](https://ligh
       * [opics](https://github.com/siepic/opics)
       * [SignalIntegrity (linear circuit simulation)](https://github.com/TeledyneLeCroy/SignalIntegrity)
       * [scikit-rf RF simulator](https://scikit-rf.readthedocs.io/en/latest/)
+      * [EMpy](https://lbolla.github.io/EMpy/ring-resonators-photonic-circuits/) ([code](https://github.com/lbolla/EMpy)) - Optical ring resonators (APRR, SRR, NRR CROWs), MZI/etalon filters, and Redheffer S-matrix cascades.
   - pyFDA filter design [code](https://github.com/chipmuenk/pyfda) and [docs](https://pyfda.readthedocs.io/en/latest/manual/input_specs.html)
   - Optical communications
     - [optiCommPy](https://github.com/edsonportosilva/OptiCommPy)

@@ -53,6 +53,7 @@ If you are new to Git and Python I recommend reading this [article](https://ligh
   - [dphox](https://github.com/solgaardlab/dphox) - includes 3D MEMs structures
 - [masque](https://mpxd.net/code/jan/masque)
 - [klamath](https://mpxd.net/code/jan/klamath)
+- [layouttk](https://github.com/zwh42/layouttk) - GDSII and OASIS toolkit for layer extraction and window clipping, with Python, Rust, and a headless CLI.
 - [nazca](https://nazca-design.org/download/)
 - [qiskit-metal](https://github.com/Qiskit/qiskit-metal) - IBM superconducting based qubits.
 

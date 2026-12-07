@@ -149,6 +149,7 @@ If you are new to Git and Python I recommend reading this [article](https://ligh
     - [rayoptics](https://github.com/mjhoptics/ray-optics) - Optical design and analysis in Python
     - [optiland](https://github.com/HarrisonKramer/optiland) - Comprehensive optical design with GPU-accelerated ray tracing via PyTorch
     - [pyrate](https://github.com/mess42/pyrate) - Optical raytracing based on Python
+    - [os-optics](https://github.com/JunLin615/os-optics) - MIT-licensed Python optical design and 3D physical simulation engine for multi-element imaging lenses, free-space/quantum benches, and agent workflows
     - [scattering tools](https://github.com/rafael-fuente/diffractsim)
   - adaptive optics
     - [AOtools](https://github.com/AOtools)

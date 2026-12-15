@@ -234,6 +234,7 @@ If you are new to Git and Python I recommend reading this [article](https://ligh
   - [pyrolab](https://github.com/BYUCamachoLab/pyrolab)
   - LabEXT [docs](https://labext.readthedocs.io/en/latest/) and [code](https://github.com/LabExT/LabExT)
   - [SiePIC lab](https://github.com/SiEPIC/SiEPIClab)
+  - [photonics-engineering-tools](https://github.com/omniwavelength/photonics-engineering-tools) - Open-source Python optical engineering formulas (pulsed peak power, linewidth/coherence, dBm link budget) and RS232/SCPI laser control examples.
   - [hardware testing framework](https://github.com/google/openhtf) - Google
   - [pic-wafer](https://github.com/DerekK88/PIC_WaferProbeSystem) 
   - [laval python lab](https://github.com/Simon-Belanger/ULPythonLab) 

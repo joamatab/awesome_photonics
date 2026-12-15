@@ -282,6 +282,8 @@ If you are new to Git and Python I recommend reading this [article](https://ligh
 ## other links
 
 - [princeton notebooks](https://github.com/simbilod/ELE559-simulations)
+- [PICdemo01](https://github.com/unipicto/PICdemo01) - open InP transceiver demonstrator, from layout (Nazca) to boards (KiCad), firmware and link, field and finite-element simulations (femwell, openEMS). Simulated, not yet fabricated.
+- [PICdemo02](https://github.com/unipicto/PICdemo02) - continues PICdemo01 with the same chip: a network port, a line card for 10 Gb/s Ethernet through the chip and a standard 12-fibre connector. Simulated, not yet fabricated.
 - https://hackmd.io/@joamatab/rJngxJudr#/
 - https://git.shivering-isles.com/shivering-isles/infrastructure
 - https://github.com/awesome-selfhosted/awesome-selfhosted

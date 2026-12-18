@@ -93,6 +93,7 @@ If you are new to Git and Python I recommend reading this [article](https://ligh
     - [fdtdx](https://github.com/ymahlau/fdtdx)
     - [Luminescent](https://github.com/paulxshen/Luminescent.jl)
     - [fdtdz](https://github.com/spinsphotonics/fdtdz)
+    - [PhotonSmith](https://github.com/nazeeh111/PhotonSmith) - Design two-dimensional photonic gratings and inspect simulated fields and spectra.
     - [meep FDTD](https://github.com/NanoComp/meep)
       - [meep ipkiss integration](https://github.com/luceda/ipkiss_meep_integration)
       - [meep docker image](https://hub.docker.com/r/mochen4/meepdocker) - [code](https://github.com/mochen4/meepdocker)

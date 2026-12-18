@@ -290,3 +290,5 @@ If you are new to Git and Python I recommend reading this [article](https://ligh
 - [Awesome electronics](https://github.com/kitspace/awesome-electronics)
 - [Awesome scientific computing](https://github.com/nschloe/awesome-scientific-computing)
 - [Awesome lists](https://github.com/sindresorhus/awesome)
+- [DXZ Automotive Lighting Calculators](https://github.com/DXZ-Lighting/automotive-lighting-calculators) - open source calculators and reproducible examples for LED throw distance, lux and DC harness voltage drop.
+- [DXZ Automotive Lighting Engineering Guide](https://github.com/DXZ-Lighting/automotive-lighting-engineering-guide) - open engineering reference for photometry, beam patterns, electrical systems, IP testing and OEM/ODM validation in automotive auxiliary lighting.

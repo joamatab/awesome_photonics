@@ -290,5 +290,5 @@ If you are new to Git and Python I recommend reading this [article](https://ligh
 - [Awesome electronics](https://github.com/kitspace/awesome-electronics)
 - [Awesome scientific computing](https://github.com/nschloe/awesome-scientific-computing)
 - [Awesome lists](https://github.com/sindresorhus/awesome)
-- [phi24](https://payhip.com/b/mWw35) - time mirror design package. Paid, source-available, simulation only (not open source); evaluation US$499, commercial US$4,999.
-- [Faza](https://payhip.com/b/ZHvPV) - analog coprocessor design package. Paid, source-available, simulation only (not open source); evaluation US$499, commercial US$4,999.
+- [phi24](https://payhip.com/b/mWw35) - time mirror design package. Paid, source-available, simulation only (not open source); simulation results are not validated for fabrication; evaluation US$499, commercial US$4,999, each a one-time download.
+- [Faza](https://payhip.com/b/ZHvPV) - analog coprocessor design package. Paid, source-available, simulation only (not open source); simulation results are not validated for fabrication; evaluation US$499, commercial US$4,999, each a one-time download.

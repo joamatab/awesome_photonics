@@ -189,6 +189,7 @@ If you are new to Git and Python I recommend reading this [article](https://ligh
 - Lugiato Lefever Equation (LLE) to calculate propagation in ring resonators:
     - [PyGLLE](https://github.com/omelchert/pyGLLE) is nice and simple
     - [PyLLE](https://github.com/gregmoille/pyLLE) has more features
+    - [Roundtrip](https://github.com/luyan3/roundtrip-lle) - Browser solver for the normalized Lugiato–Lefever equation with interactive detuning sweeps and Kerr comb spectra.
 
 - material database
 

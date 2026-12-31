@@ -290,3 +290,4 @@ If you are new to Git and Python I recommend reading this [article](https://ligh
 - [Awesome electronics](https://github.com/kitspace/awesome-electronics)
 - [Awesome scientific computing](https://github.com/nschloe/awesome-scientific-computing)
 - [Awesome lists](https://github.com/sindresorhus/awesome)
+- [laserearth-optics-tools](https://github.com/lenotree2-debug/laserearth-optics-tools) - Zero-dependency Python CLI for line laser fan-angle geometry, angular beam drift conversion, and IEC 60825-1 visible laser safety.
